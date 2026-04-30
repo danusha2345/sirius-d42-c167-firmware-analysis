@@ -1,0 +1,4 @@
+proshivka.bin
+size_bytes=524288
+size_hex=0x80000
+sha256=ec9a74211bc191bef53386020f15a43b8a5927d690c39309e48179027fcd1e2e
